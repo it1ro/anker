@@ -1,0 +1,3 @@
+anki_connect_url: "http://localhost:8765"
+config_path: "./decks"
+

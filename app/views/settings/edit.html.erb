@@ -1,0 +1,16 @@
+<h1>Настройки</h1>
+
+<%= form_with url: settings_path, method: :put, local: true do |f| %>
+  <div>
+    <%= f.label :anki_connect_url, "AnkiConnect URL" %><br>
+    <%= f.text_field :anki_connect_url, value: @settings["anki_connect_url"] %>
+  </div>
+
+  <div>
+    <%= f.label :config_path, "Путь к конфигу колод" %><br>
+    <%= f.text_field :config_path, value: @settings["config_path"] %>
+  </div>
+
+  <%= f.submit "Сохранить" %>
+<% end %>
+
